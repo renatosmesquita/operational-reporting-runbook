@@ -111,3 +111,4 @@ O documento também registra uma projeção de chamados atendidos de 543 (2017) 
 **Tipo:** Projeto demonstrativo de Runbook / Data Engineering Operations  
 **Domínio:** Indicadores operacionais, eficiência e qualidade  
 **Idioma:** Português
+**Autor** **Renato da Silva Mesquita** — Especialista em BI | Engenheiro de Dados | Arquiteto de Dados
