@@ -1,0 +1,12 @@
+flowchart LR
+    SRC["Fontes corporativas<br/>Sistemas / CSV / XLS / FTP"] --> ING["Extração"]
+    ING --> STG["Staging"]
+    STG --> TRF["Tratamento<br/>Regras de negócio"]
+    TRF --> DW["Data Warehouse"]
+    DW --> DQ["Validação e reconciliação"]
+    REF["Fonte oficial"] --> DQ
+    DQ -->|Aprovado| PUB["Publicação"]
+    DQ -->|Divergência| HOLD["Bloqueio / incidente"]
+    PUB --> KPI["KPIs"]
+    PUB --> DASH["Dashboards"]
+    PUB --> REP["Relatórios e bases"]
